@@ -1,0 +1,2 @@
+# jackpot
+gold inside
